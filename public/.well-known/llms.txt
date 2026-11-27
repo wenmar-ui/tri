@@ -1,0 +1,16 @@
+# The Retirement Institute
+
+Independent, unbiased consumer education, guides, and resources on Medicare, annuities, estate planning, and tax minimization for mature Americans. Operated by an educational services organization funded by local financial sponsors to shield mature Americans from commercial noise.
+
+## Core Resources
+
+- [Home](https://theretirementinstitute.org/): Landing page with featured columns, latest articles, and free magazine subscription options.
+- [Medicare Portal](https://theretirementinstitute.org/?tab=medicare): Demystifies Medicare Parts A, B, C, and D, premiums (such as Part B updates), deductible details, and Advantage vs. Original plan comparisons.
+- [Annuities & Guaranteed Income](https://theretirementinstitute.org/?tab=annuities): Educational comparison of fixed index annuities (FIAs) vs. SPIAs, principal protection, and lifetime income options.
+- [Estate & Living Trusts](https://theretirementinstitute.org/?tab=trust): Principles of estate preservation, living trusts vs. probate, private asset transfer corridors, and legacy audits.
+- [Retirement Tax Planning](https://theretirementinstitute.org/?tab=taxes): Strategic Roth conversions, Required Minimum Distributions (RMDs) formulas, and tax-bracket minimization.
+- [Planning Tools & Calculators](https://theretirementinstitute.org/?tab=planning-tools): Interactive calculators for nest egg depletion, RMD estimation, and annuity payout analysis.
+- [TRI Monthly Magazine](https://theretirementinstitute.org/?tab=magazine): Ad-free digital print magazine reader covering health, lifestyle, and financial guides.
+- [Educational Resource Library](https://theretirementinstitute.org/?tab=articles): Directory of all published senior retirement columns, check-lists, and articles.
+- [About Dennis M. Postema](https://theretirementinstitute.org/?tab=about): Background on the RFC®, bestselling author, and founder of The Retirement Institute.
+- [Mission & Charter](https://theretirementinstitute.org/?tab=mission): Objective standards and compliance oversight guidelines.

@@ -1,0 +1,378 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Core Portal Pages -->
+  <url>
+    <loc>https://theretirementinstitute.org/</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/medicare</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/annuities</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/trust</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/taxes</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/magazine</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/articles</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/planning-tools</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/about</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/mission</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/privacy</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/terms</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://theretirementinstitute.org/disclaimer</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- Educational Articles & Columns (42 Total) -->
+  <!-- Inside the Magazine: Ad-Free Clarity -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/about-magazine</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- The New $2,100 Part D Drug Cap -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/social-security</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- The 2026 Social Security COLA -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/cola-2026-update</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- SPIA Payouts Hit a 15-Year High -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/annuities</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- What Long-Term Care Really Costs in 2026 -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/life-insurance</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Aging in Place with Home Health Care -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/aging-in-place</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- A Retiree\ -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/mens-health-checklist</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Part B Premium Rises to $202.90 -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/medicare-part-b</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Fixed vs. Index vs. Immediate Annuities -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/annuity-comparison</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- The New $6,000 Senior Tax Deduction -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/tax-planning</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- 7 Habits to Help Protect Your Memory -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/retirement-lifestyle</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Vaccines Medicare Covers for Free -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/medicare-vaccines</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Why a Living Trust Beats Probate -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/living-trust-probate</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Medicare Advantage vs. Original Medicare -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/medicare-advantage-vs-original</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Accessible Summer Travel on a Budget -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/senior-summer-travel</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Medicare Will Cut Prices on 15 More Drugs in 2027 — Ozempic Included -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/medicare-drug-price-negotiation-2027</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Annuity Sales Set Another Record: $124 Billion in One Quarter -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/annuity-sales-record-q2-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- The Shingles Vaccine and Dementia Risk: What a Big Study Found -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/shingles-vaccine-dementia-risk</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Medicare -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/medicare-wiser-pilot-update-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Full Retirement Age Hits 67 This Fall — What It Means for Your Benefits -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/full-retirement-age-67-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Fixed Annuity Rates in September 2026: Near 6.3% — for How Long? -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/fixed-annuity-rates-fall-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Nursing Home Costs in 2026: Nearly $130,000 a Year -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/nursing-home-costs-130000-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Fall Vaccines for Seniors 2026: Flu, COVID, and RSV, Explained -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/fall-vaccines-seniors-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Estimated Taxes for Retirees: Is September 15 Your Tax Day? -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/september-15-estimated-taxes-retirees</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Your Medicare ANOC Letter for 2027: Big Changes to Watch For -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/medicare-anoc-2027-plan-changes</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Social Security -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/2027-social-security-cola-estimate</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Immediate Annuity Payouts Hit a Record: What They Pay in 2026 -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/immediate-annuity-record-payouts-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Medicaid Work Requirements Begin January 1: Who Should Prepare Now -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/medicaid-new-rules-january-2027</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Healthy Aging Month: Habits That Science Says Add Good Years -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/healthy-aging-month-2026-habits</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Life Insurance Awareness Month: The $12 Trillion Coverage Gap -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/life-insurance-awareness-month-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Medicare 2027 Costs: The $2,400 Drug Cap and Numbers to Know -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/medicare-2027-drug-cap-2400</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Grandparents Day 2026: Inside the $903 Billion Grandparent Economy -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/grandparents-day-903-billion</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Fixed Index Annuity Caps and Participation Rates, Explained -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/fixed-index-annuity-caps-participation</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- It -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/assisted-living-week-costs-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- World Alzheimer -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/world-alzheimers-month-2026-advances</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- 56% of Adults Have No Estate Plan. Here -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/estate-planning-fall-checklist-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Medicare Open Enrollment Starts October 15: Your September Prep List -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/medicare-open-enrollment-2027-prep</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Fall Travel for Retirees: The Shoulder Season Is Shrinking -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/fall-shoulder-season-travel-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- The 4 Percent Rule Slips to 3.9%: What It Means for Withdrawals -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/4-percent-rule-now-3-9</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Aging in Place in 2026: What Home Care Really Costs -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/home-care-costs-aging-in-place-2026</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Falls Prevention for Seniors: A Weekend Home-Safety Sweep -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/falls-prevention-week-home-safety</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Fall Tax Tune-Up: The $6,000 Senior Deduction, QCDs, and RMDs -->
+  <url>
+    <loc>https://theretirementinstitute.org/articles/fall-tax-tune-up-senior-deduction</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

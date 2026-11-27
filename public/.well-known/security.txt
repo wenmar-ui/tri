@@ -1,0 +1,4 @@
+Contact: mailto:contact@theretirementinstitute.org
+Preferred-Languages: en
+Policy: https://theretirementinstitute.org/?tab=terms
+Canonical: https://theretirementinstitute.org/.well-known/security.txt

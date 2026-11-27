@@ -1,0 +1,63 @@
+﻿# The Retirement Institute
+
+> Independent, unbiased consumer education, guides, and resources on Medicare, annuities, estate planning, and tax minimization for mature Americans. Operated by an educational services organization funded by local financial sponsors to shield mature Americans from commercial noise.
+
+## Core Resources
+
+- [Home](https://theretirementinstitute.org/): Landing page with featured columns, latest articles, and free magazine subscription options.
+- [Medicare Portal](https://theretirementinstitute.org/medicare): Demystifies Medicare Parts A, B, C, and D, Part B premiums (.90 in 2026), deductible details (), and Part D ,100 / ,400 out-of-pocket drug caps.
+- [Annuities & Guaranteed Income](https://theretirementinstitute.org/annuities): Educational comparison of fixed index annuities (FIAs) vs. SPIAs, principal protection, and lifetime income options.
+- [Estate & Living Trusts](https://theretirementinstitute.org/trust): Principles of estate preservation, living trusts vs. probate, private asset transfer corridors, and legacy audits.
+- [Retirement Tax Planning](https://theretirementinstitute.org/taxes): Strategic Roth conversions, Required Minimum Distributions (RMDs) formulas, ,000 senior tax deduction, and tax-bracket minimization.
+- [Planning Tools & Calculators](https://theretirementinstitute.org/planning-tools): Interactive calculators for nest egg depletion, RMD estimation, and annuity payout analysis.
+- [TRI Monthly Magazine](https://theretirementinstitute.org/magazine): Ad-free digital print magazine reader covering health, lifestyle, and financial guides.
+- [Educational Resource Library](https://theretirementinstitute.org/articles): Complete archive directory of published senior retirement columns, check-lists, and articles.
+
+## Complete Article Archive & Educational Columns
+- [Inside the Magazine: Ad-Free Clarity](https://theretirementinstitute.org/articles/about-magazine)
+- [The New $2,100 Part D Drug Cap](https://theretirementinstitute.org/articles/social-security)
+- [The 2026 Social Security COLA](https://theretirementinstitute.org/articles/cola-2026-update)
+- [SPIA Payouts Hit a 15-Year High](https://theretirementinstitute.org/articles/annuities)
+- [What Long-Term Care Really Costs in 2026](https://theretirementinstitute.org/articles/life-insurance)
+- [Aging in Place with Home Health Care](https://theretirementinstitute.org/articles/aging-in-place)
+- [A Retiree\](https://theretirementinstitute.org/articles/mens-health-checklist)
+- [Part B Premium Rises to $202.90](https://theretirementinstitute.org/articles/medicare-part-b)
+- [Fixed vs. Index vs. Immediate Annuities](https://theretirementinstitute.org/articles/annuity-comparison)
+- [The New $6,000 Senior Tax Deduction](https://theretirementinstitute.org/articles/tax-planning)
+- [7 Habits to Help Protect Your Memory](https://theretirementinstitute.org/articles/retirement-lifestyle)
+- [Vaccines Medicare Covers for Free](https://theretirementinstitute.org/articles/medicare-vaccines)
+- [Why a Living Trust Beats Probate](https://theretirementinstitute.org/articles/living-trust-probate)
+- [Medicare Advantage vs. Original Medicare](https://theretirementinstitute.org/articles/medicare-advantage-vs-original)
+- [Accessible Summer Travel on a Budget](https://theretirementinstitute.org/articles/senior-summer-travel)
+- [Medicare Will Cut Prices on 15 More Drugs in 2027 — Ozempic Included](https://theretirementinstitute.org/articles/medicare-drug-price-negotiation-2027)
+- [Annuity Sales Set Another Record: $124 Billion in One Quarter](https://theretirementinstitute.org/articles/annuity-sales-record-q2-2026)
+- [The Shingles Vaccine and Dementia Risk: What a Big Study Found](https://theretirementinstitute.org/articles/shingles-vaccine-dementia-risk)
+- [Medicare](https://theretirementinstitute.org/articles/medicare-wiser-pilot-update-2026)
+- [Full Retirement Age Hits 67 This Fall — What It Means for Your Benefits](https://theretirementinstitute.org/articles/full-retirement-age-67-2026)
+- [Fixed Annuity Rates in September 2026: Near 6.3% — for How Long?](https://theretirementinstitute.org/articles/fixed-annuity-rates-fall-2026)
+- [Nursing Home Costs in 2026: Nearly $130,000 a Year](https://theretirementinstitute.org/articles/nursing-home-costs-130000-2026)
+- [Fall Vaccines for Seniors 2026: Flu, COVID, and RSV, Explained](https://theretirementinstitute.org/articles/fall-vaccines-seniors-2026)
+- [Estimated Taxes for Retirees: Is September 15 Your Tax Day?](https://theretirementinstitute.org/articles/september-15-estimated-taxes-retirees)
+- [Your Medicare ANOC Letter for 2027: Big Changes to Watch For](https://theretirementinstitute.org/articles/medicare-anoc-2027-plan-changes)
+- [Social Security](https://theretirementinstitute.org/articles/2027-social-security-cola-estimate)
+- [Immediate Annuity Payouts Hit a Record: What They Pay in 2026](https://theretirementinstitute.org/articles/immediate-annuity-record-payouts-2026)
+- [Medicaid Work Requirements Begin January 1: Who Should Prepare Now](https://theretirementinstitute.org/articles/medicaid-new-rules-january-2027)
+- [Healthy Aging Month: Habits That Science Says Add Good Years](https://theretirementinstitute.org/articles/healthy-aging-month-2026-habits)
+- [Life Insurance Awareness Month: The $12 Trillion Coverage Gap](https://theretirementinstitute.org/articles/life-insurance-awareness-month-2026)
+- [Medicare 2027 Costs: The $2,400 Drug Cap and Numbers to Know](https://theretirementinstitute.org/articles/medicare-2027-drug-cap-2400)
+- [Grandparents Day 2026: Inside the $903 Billion Grandparent Economy](https://theretirementinstitute.org/articles/grandparents-day-903-billion)
+- [Fixed Index Annuity Caps and Participation Rates, Explained](https://theretirementinstitute.org/articles/fixed-index-annuity-caps-participation)
+- [It](https://theretirementinstitute.org/articles/assisted-living-week-costs-2026)
+- [World Alzheimer](https://theretirementinstitute.org/articles/world-alzheimers-month-2026-advances)
+- [56% of Adults Have No Estate Plan. Here](https://theretirementinstitute.org/articles/estate-planning-fall-checklist-2026)
+- [Medicare Open Enrollment Starts October 15: Your September Prep List](https://theretirementinstitute.org/articles/medicare-open-enrollment-2027-prep)
+- [Fall Travel for Retirees: The Shoulder Season Is Shrinking](https://theretirementinstitute.org/articles/fall-shoulder-season-travel-2026)
+- [The 4 Percent Rule Slips to 3.9%: What It Means for Withdrawals](https://theretirementinstitute.org/articles/4-percent-rule-now-3-9)
+- [Aging in Place in 2026: What Home Care Really Costs](https://theretirementinstitute.org/articles/home-care-costs-aging-in-place-2026)
+- [Falls Prevention for Seniors: A Weekend Home-Safety Sweep](https://theretirementinstitute.org/articles/falls-prevention-week-home-safety)
+- [Fall Tax Tune-Up: The $6,000 Senior Deduction, QCDs, and RMDs](https://theretirementinstitute.org/articles/fall-tax-tune-up-senior-deduction)
+
+## About & Leadership
+
+- [About Dennis M. Postema](https://theretirementinstitute.org/about): Background on Dennis M. Postema, RFCÂ®, bestselling author, and founder of The Retirement Institute.
+- [Mission & Charter](https://theretirementinstitute.org/mission): Objective standards and compliance oversight guidelines.

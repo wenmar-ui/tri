@@ -1,0 +1,6 @@
+{
+  "name": "The Retirement Institute",
+  "description": "The premier educational resource for retirees covering Medicare, annuities, life insurance, trusts, tax planning, and everyday retirement lifestyle topics, serving as a lead generator for Postema Insurance, Postema Marketing Group, The Legacy Protectors, and Postema Accounting, featuring a monthly digital magazine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
